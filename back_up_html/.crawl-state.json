@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T06:05:01.622140+09:00",
+  "checked_at": "2026-12-06T06:05:00.646279+09:00",
   "coverage_gap": false,
   "full_at": "2026-12-01T06:05:03.883498+09:00",
   "missing_urls": [],
@@ -753,7 +753,7 @@
       "file": "\u4f53\u4f4d\u30fb\u884c\u52d5\u30fb\u30b7\u30c1\u30e5.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%c3%b1%b8%ec%bd%b8": {
-      "date": "2026-11-25T02:00:55+09:00",
+      "date": "2026-12-05T08:41:39+09:00",
       "file": "\u5358\u8a9e\u96c6.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%c6%c3%c4%a7%a1%a6%c2%ce%b7%bf%a1%a6%c8%b1%b7%bf": {
@@ -783,6 +783,10 @@
     "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a4%e4%b9%d4": {
       "date": "2026-11-10T01:45:24+09:00",
       "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u3084\u884c.html"
+    },
+    "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a5%a2%a5%a4%a5%c9%a5%eb%a5%de%a5%b9%a5%bf%a1%bc%b7%cf": {
+      "date": "2026-12-05T17:40:41+09:00",
+      "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u30a2\u30a4\u30c9\u30eb\u30de\u30b9\u30bf\u30fc\u7cfb.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/TYPE%2dMOON": {
       "date": "2026-10-31T03:03:33+09:00",

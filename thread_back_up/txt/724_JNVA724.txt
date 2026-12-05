@@ -1,0 +1,623 @@
+なんJNVA部★724
+
+1 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった  </b>(ﾜｯﾁｮｲ 7eb0-+QYe)<b> 2026/12/05(土) 11:17:39.37
+ !extend:default:vvvvv:1000:512:donguri=0/3: <br> !extend:default:vvvvv:1000:512:donguri=0/3: <br> スレ立てのときは↑の!extend:default:vvvvv:1000:512:donguri=0/3:を3行ぐらいに増やしてな <br> なんJNVA部Wiki: https://seesaawiki.jp/nai_ch/d/ <br> Danbooru謹製タグ辞典: https://danbooru.donmai.us/posts?tags=tag_groups <br> 避難所: http://bbs.jpnkn.com/test/read.cgi/JNVA/1696574746/ <br> 避難所: ぷにぷにNVA部★33 http://bbs.punipun%69.eu/test/read.cgi/leafeon/1788017725/ <br> ※前スレ <br> なんJNVA部★723 <br> https://fate.5ch.io/test/read.cgi/liveuranus/1796130595/ <hr>VIPQ2_EXTDAT: default:vvvvv:1000:512:donguri=0/3: EXT was configured 
+
+2 </b> <span style="color:green;">警備員[Lv.172][苗]</span><b> </b>(ﾜｯﾁｮｲ 4eb0-+QYe)<b> 2026/12/05(土) 11:18:35.84
+ ■アップローダーについて <br> 「megaの復号キーが分からん」…「#」以下も含めたURL全体をコピペして飛べ <br> https://imgur.com/…メタデータは削除される。自分が上げた画像を一覧したい（要ログイン）ときに。エロNG。webp非対応 <br> https://ul.h3z.jp/…エロOK。ただし性器を見せびらかすような表現は修正ありでもNG。jpgのEXIFは削除されるがwebpのメタデータは削除されない <br> https://catbox.moe/…2026年4月24日ごろ、litterも含めたURLが5chのNGワードに登録された。どうしてもcatboxのURLを貼りたいときはhttps://cat○box.moe/&#65374;などと書く。メタデータ入りの画像を貼りたい、自分が上げた画像を一覧したい（要ログイン）ときに。エロや画像以外もOK。やや不安定で閲覧やログインできない時がある <br> https://imgbb.com/…メタデータ入りの画像を貼りたい、自分が上げた画像を一覧したい（要ログイン）ときに。エロNGだがある程度までは黙認（ただしアカウントBANに事前の警告はない）。画像のURLにはアップした画像のファイル名がそのまま使われるが、URL末尾のファイル名の部分は適当な文字列に変更してもかまわない <br> https://tadaup.jp/…メタデータはアップ後少し経つと削除される。アップロードした画像や動画、音声などのファイルは1時間／1日／1週間で削除される（アップ時に選択）。削除されない「イラスト保管庫」はイラスト専用。ユーザー登録すると自分が上げた画像を一覧できる。18禁画像を上げるとき用のチェックボックスがある <br> ※NovelAIの画像生成情報はPNGのメタデータだけでなくアルファチャンネルにも埋め込まれており、imgurに上げてもアルファチャンネルに埋め込まれた生成情報は残る <br> ■Illustrious-XL-v0.1について https://seesaawiki.jp/nai_ch/d/illustrious_xl_01tips <br> ■animaについて https://seesaawiki.jp/nai_ch/d/anima <br> ■MiniMax H3について https://seesaawiki.jp/nai_ch/d/MiniMaxH3tips <br> ■MOSS-Imageについて https://seesaawiki.jp/nai_ch/d/moss-image 
+
+3 </b> <span style="color:green;">警備員[Lv.172][苗]</span><b> </b>(ﾜｯﾁｮｲ 4eb0-+QYe)<b> 2026/12/05(土) 11:19:02.86
+ ■その他 <br> Q.名前欄の「警備員[Lv.0][新芽]」みたいな表示はなに?　→　「どんぐり」。現在は人を識別できることがある以上の意味はない。時間経過と書き込み数でレベルが上がる（ https://donguri.5ch.io/faq 、 https://donguri.wikiru.jp/ も参照）。スマホや回線によってはよく0に戻る。 https://seesaawiki.jp/nai_ch/d/donguri を読んでどんぐりログインし、どんぐりネームを変更するとレベルが下がらなくなる <br> Q.NovelAIの話題が少ないんだけど　→　&gt;&gt;1のWikiにある「雑談スレ」にユーザーが集まっている。CG板にもNovelAIスレがある https://mevius.5ch.io/test/read.cgi/cg/1792104578/ <br> Q.ComfyUIのインストール方法がたくさんあってどれがいいのかわからない　→　https://note.com/hirorohi03/n/n1aa02e7ce276 を参照 <br> Q.EasyWan22ってどう?　→　推奨しない。メンテされなくなってしばらく経ち、現在はインストールに失敗する <br> Q. この低スペックでMiniMax H3は動くの?　→　VRAM8GB/RAM16GBでも遅いけど動いたという報告がある。とりあえずやってみなはれ <br> Q.&#127880;ってなに?　→　https://seesaawiki.jp/nai_ch/d/%b8%c5%bb%f6%b5%ad#content_4_136 を参照 <br> Q.部族語ってなに?　→　danbooruタグを並べたようなプロンプトのこと。 https://fate.5ch.io/test/read.cgi/liveuranus/1755257819/970 を参照 
+
+4 </b> <span style="color:green;">警備員[Lv.172][苗]</span><b> </b>(ﾜｯﾁｮｲ 4eb0-+QYe)<b> 2026/12/05(土) 11:20:21.21
+ 20まで書き込みよろしくたのむ <br> https://i.ibb.co/VcHjSn21/VcHjSn21.jpg 
+
+5 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった </b>(ﾜｯﾁｮｲ 971e-wA/n)<b> 2026/12/05(土) 11:35:55.43
+ サンイチ <br>  <br> https://i.imgur.com/TmGcCvO.jpeg 
+
+6 </b> <span style="color:green;">警備員[Lv.169][UR武][SSR防][苗]</span><b> </b>(ﾜｯﾁｮｲ 8ba6-+p2n)<b> 2026/12/05(土) 11:36:43.97
+ サンイチ <br> https://i.ibb.co/xqN2qKQQ/1205-moss.jpg 
+
+7 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.99][SR武][SR防][苗]</span><b> </b>(ﾜｯﾁｮｲ 5a31-UjaP)<b> 2026/12/05(土) 11:39:22.27
+ サンイチdeepseek (mossref + lora) <br> https://test-up.pages.dev/akpdqj.webp <br> https://test-up.pages.dev/zsqkh9.webp 
+
+8 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.14]</span><b> </b>(ﾜｯﾁｮｲ 1ad6-1RTa)<b> 2026/12/05(土) 11:46:40.44
+ サンイチ <br> あいつをSnapRefでMOSSに転送しようとした結果 <br> 転送失敗で肉塊ってSFあるあるやね、合掌 <br> https://tadaup.jp/CCEPRieO.webp 
+
+9 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.14]</span><b> </b>(ﾜｯﾁｮｲ 1ad6-1RTa)<b> 2026/12/05(土) 11:47:12.65
+ こっちはうまくいった例 <br> プロンプト大事 <br> https://tadaup.jp/Cu7Mbexa.webp 
+
+10 </b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 6efa-tHFG)<b> 2026/12/05(土) 11:54:31.98
+ サンイチ <br> 銀髪ショート素直クールにはタコさんがよく似合う <br> https://tadaup.jp/CQUd2inq.png 
+
+11 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 1707-jcKo)<b> 2026/12/05(土) 11:55:13.34
+ サンイチ 
+
+12 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 97b3-LxZx)<b> 2026/12/05(土) 12:00:35.18
+ サンイチ <br> https://i.imgur.com/FoL3kjC.jpeg 
+
+13 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.16]</span><b> </b>(ﾜｯﾁｮｲ 976a-JOFf)<b> 2026/12/05(土) 12:01:53.17
+ エッチなサンイチ <br> https://tadaup.jp/CQKrlJx7.jpg <br> https://tadaup.jp/CoZBK9vw.jpg 
+
+14 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 9723-XSOB)<b> 2026/12/05(土) 12:02:36.87
+ サンイチ <br>  <br> https://tadaup.jp/CukMA3Yb.mp4 (※音量注意) <br>  <br> 「MiniMax H3 Context Windows」を利用した長尺リップシンクの応用実験。 <br> 12秒(294F)単位で2秒(56F)の重複、合計90秒(9window、2,164F)を一括生成。 <br> 「solit_conds_to_windows = true」で、9window分のConditioningを「Conditioning (Combine)」で連結指定。 <br>  <br> 長尺系の実験は1回の試行に時間がかかるのが難点やね。 
+
+15 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ cac6-1RTa)<b> 2026/12/05(土) 12:08:01.01
+ サンイチ <br> https://tadaup.jp/CcGvxrh2.mp4 
+
+16 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.3][新芽]</span><b> </b>(ﾜｯﾁｮｲ fec9-9J6h)<b> 2026/12/05(土) 12:10:36.52
+ さんいち <br>  <br> &gt;&gt;7 <br> アニメ化するってどっかで見たなこの絵柄 
+
+17 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 0b85-rMhj)<b> 2026/12/05(土) 12:20:03.93
+ さんいち <br> AnimaでDeepseekerちゃん <br>  <br> https://tadaup.jp/CnmCr2El.png <br> https://tadaup.jp/CkUKNwaF.png 
+
+18 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.16]</span><b> </b>(ﾜｯﾁｮｲ b760-3xEj)<b> 2026/12/05(土) 12:21:41.28
+ ダニカがいっぱいいると思ったらなんかちがかった 
+
+19 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ ef42-1RTa)<b> 2026/12/05(土) 12:24:35.56
+ &gt;&gt;12 <br> 塊魂好き 
+
+20 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ｱｳｱｳｳｰ Sa47-9J6h)<b> 2026/12/05(土) 12:37:35.84
+ &gt;&gt;12 <br> 初代の塊オンザロックすき <br> 塊オンザスウィングだいすき <br>  <br> 2代目の塊オンザロックきらい 
+
+21 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.17]</span><b> </b>(ﾜｯﾁｮｲ 76d2-1RTa)<b> 2026/12/05(土) 12:37:43.33
+ &gt;&gt;12 <br> なんか見てて幸せになる絵やなぁ 
+
+22 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ 8b3b-iOxn)<b> 2026/12/05(土) 12:40:22.94
+ ロリコンって人口の5%しかいないらしい <br> でもネットみてると3&#65374;4割くらいはロリコンな気がする&#129402; 
+
+23 </b> <span style="color:green;">警備員[Lv.172][苗]</span><b> </b>(ﾜｯﾁｮｲ 4eb0-+QYe)<b> 2026/12/05(土) 12:41:17.01
+ 前スレ993 <br> https://fate.5ch.io/test/read.cgi/liveuranus/1796130595/993 <br>  <br> ibisOfficeはExcelやWordの再現性を一番重視していて、ほんの少しのずれも許さず何度もテストして開発しているらしいで <br>  <br> https://forest.watch.impress.co.jp/docs/news/2147849.html 
+
+24 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 4fd6-p22Z)<b> 2026/12/05(土) 12:45:46.59
+ サンイチ <br> https://tadaup.jp/CQmxjYLo.mp4 
+
+25 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.8][新]</span><b> </b>(ﾜｯﾁｮｲ 9706-4u/X)<b> 2026/12/05(土) 12:45:53.91
+ セコい人間になっちゃってるのか 
+
+26 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ｱｳｱｳｳｰ Sa47-fTQT)<b> 2026/12/05(土) 12:50:14.79
+ &gt;&gt;23 <br> ibispaintのところが作ってるんか <br> キッズ向けのお絵描きアプリのイメージしか無かったから意外やな 
+
+27 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.15]</span><b> </b>(ﾜｯﾁｮｲ 1ad6-1RTa)<b> 2026/12/05(土) 12:50:53.55
+ &gt;&gt;25 <br> もう書かれてた・・・ 
+
+28 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった </b>(ﾜｯﾁｮｲ 971e-wA/n)<b> 2026/12/05(土) 12:54:41.58
+ Deepseekちゃんかわヨ <br>  <br> https://i.imgur.com/S7kJm0u.jpeg 
+
+29 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.3][新芽]</span><b> </b>(ﾜｯﾁｮｲ fe93-hv2J)<b> 2026/12/05(土) 12:57:15.69
+ deepseekちゃんはchibiとおっぱい形態で二兎を得ているのがズルいと思います 
+
+30 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][芽]</span><b> </b>(ﾜｯﾁｮｲ fed6-1RTa)<b> 2026/12/05(土) 13:00:22.58
+ OSたんみたいなブーム来てるの？ 
+
+31 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.31]</span><b> </b>(ﾜｯﾁｮｲ b6aa-+p2n)<b> 2026/12/05(土) 13:06:32.80
+ Deepseekちゃん見てて思ったけど長身巨乳キャラって一般的にはクール系とかリアル目な顔つきだけどロリっぽくすると意外と良いもんだな 
+
+32 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ ef42-1RTa)<b> 2026/12/05(土) 13:07:33.09
+ 大食いキャラなのもネタにしやすくて <br> 悔しい・・・ 
+
+33 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.6][新]</span><b> </b>(ﾜｯﾁｮｲ 4782-64YI)<b> 2026/12/05(土) 13:08:02.33
+ サンイチ(画像無し <br>  <br> &gt;&gt;24 <br> 汚いおっさんが画面に映ったじゃねぇか 
+
+34 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.2][新芽]</span><b> </b>(ｱｳｱｳｳｰ Sa47-9J6h)<b> 2026/12/05(土) 13:10:56.38
+ &gt;&gt;30 <br> 中国だと擬人化が密かに流行ってる <br> 特にdeepseekは「あんまり賢くないくせにめっちゃ大飯喰らい」みたいなイメージみたい <br> かわいい <br>  <br> ワイは勝手にwindows meみたいなイメージを持ってる 
+
+35 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.6][新]</span><b> </b>(ﾜｯﾁｮｲ efe2-iypp)<b> 2026/12/05(土) 13:10:57.08
+ サンイチ <br> MOSSで絵柄lora作り諦めたで <br> animaのような再現度はワイには無理や 
+
+36 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.12]</span><b> </b>(ﾜｯﾁｮｲ 0b85-2lvi)<b> 2026/12/05(土) 13:11:30.00
+ &gt;&gt;14 <br> pink板で下らない歌詞シリーズ貼ってたニキよな？ <br> やる事が一貫してブレなくて草 
+
+37 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ ef42-1RTa)<b> 2026/12/05(土) 13:24:36.33
+ サンイチ <br> 半導体株が弱くてシナシナや <br> https://tadaup.jp/CdSLM6qR.mp4 
+
+38 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ 971f-1RTa)<b> 2026/12/05(土) 13:33:43.83
+ サンイチ <br> https://tadaup.jp/CliaHkwC.jpg 
+
+39 </b> <span style="color:green;">警備員[Lv.172][苗]</span><b> </b>(ﾜｯﾁｮｲ 4eb0-+QYe)<b> 2026/12/05(土) 13:36:25.59
+ &gt;&gt;26 <br> https://www.ibis.ne.jp/20261014-ibisoffice/ <br>  <br> プレスリリースによると、ストレージサービスでOffice文書のプレビュー機能を提供するので開発したそうや <br> だからOffice文書を正確にプレビューするのが至上命題なんやね 
+
+40 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 47b4-1RTa)<b> 2026/12/05(土) 13:37:58.34
+ &gt;&gt;38 <br> 今生でヤってるのにこっちにゴム渡してくるのいい感じに脳破壊してくれてええな 
+
+41 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ 97b3-LxZx)<b> 2026/12/05(土) 13:38:50.94
+ だが待ってほしい <br> 精通してないだけなのではないか 
+
+42 </b> <span style="color:green;">警備員[Lv.89][SSR武][UR防][苗]</span><b> </b>(ﾜｯﾁｮｲ 8b38-+QYe)<b> 2026/12/05(土) 13:40:23.89
+ サンイチ <br> https://tadaup.jp/Clnc2OoP.webp 
+
+43 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.31]</span><b> </b>(ﾜｯﾁｮｲ b6aa-+p2n)<b> 2026/12/05(土) 13:45:52.67
+ 最近思うんだけど音楽ってAIのほうが良い場合ないか？ <br> 最近の最先端のAI音楽(大抵の場合淫夢系)ってなんか人力ソングよりもダイレクトに脳に響いてくる気がする 
+
+44 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.5][新芽]</span><b> </b>(ﾜｯﾁｮｲ 97b3-LxZx)<b> 2026/12/05(土) 13:53:49.92
+ やっぱ大ヒット曲のサビとか展開はAIのチェリーピッキング越えてるなぁと今はまだ思うわ <br> ただ、そんな名曲をワイ好みのジャンルにAIアレンジしたシリーズがめっちゃハマる <br> ケニアの民族が2週間後に歌っていた魂のルフランとか 
+
+45 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ ca5f-1RTa)<b> 2026/12/05(土) 14:05:13.77
+ INMUKINGのようなセンスある曲調もあるし、AIゲーム音楽でも感動出来る時代になるかもしれねえ 
+
+46 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.5][新]</span><b> </b>(ﾜｯﾁｮｲ fe93-hv2J)<b> 2026/12/05(土) 14:07:37.42
+ 音楽はチャッピー丸出しの歌詞が課題やな <br> sunoは十分聴けるクオリティ 
+
+47 </b> <span style="color:green;">警備員[Lv.241][UR武][UR防+2][木]</span><b> </b>(ﾜｯﾁｮｲ 47e4-1RTa)<b> 2026/12/05(土) 14:07:54.84
+ サンイチもうすぐクリスマス <br> https://i.imgur.com/EQcUCVC.png <br> https://i.imgur.com/tclzfj3.png 
+
+48 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ b64f-iBHy)<b> 2026/12/05(土) 14:11:10.03
+ ボーカルはAIの方がもう上に感じる 
+
+49 </b> <span style="color:green;">警備員[Lv.37]</span><b> </b>(ﾜｯﾁｮｲ 5707-1RTa)<b> 2026/12/05(土) 14:15:38.39
+ 絶滅したダッチトランス・ハードトランス風の曲がワイの脳に刺さりまくったけど <br> なんか作れなくなったんゴねえ‥･ <br> sunoは一期一会や 
+
+50 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 97c0-vcDJ)<b> 2026/12/05(土) 14:20:45.22
+ chibiの撃たれるやつ好き 
+
+51 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.20]</span><b> </b>(ﾜｯﾁｮｲ 0b85-PsK2)<b> 2026/12/05(土) 14:21:53.43
+ 歌手に限らずだけど、長く創作続けてると流行への逆張精神が勝つようになる <br> 自分でムーヴメントを作りたい欲と流行りに乗ったら負けって精神 <br> だからinmu kingみたいな万人がノれるような曲が全然出てなかった 
+
+52 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.18]</span><b> </b>(ﾜｯﾁｮｲ 76d2-1RTa)<b> 2026/12/05(土) 14:22:20.82
+ サンイチ、咀嚼音がなんかいや <br> https://tadaup.jp/Cl9jZ3Dm.mp4 
+
+53 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">ハンター[Lv.1826][UR武限+132][UR防限+100][初段森]</span><b> </b>(ﾜｯﾁｮｲ 1703-oT9H)<b> 2026/12/05(土) 14:23:35.62
+ 昔から音楽興味なく全く聴かないのに1回見ただけのINMU KINGが頭の中で再生される 
+
+54 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.10]</span><b> </b>(ﾜｯﾁｮｲ 1aa0-vez6)<b> 2026/12/05(土) 14:24:58.96
+ &gt;&gt;48 <br> 元々レコーディングされたボーカル音源は平成の時代からコンピュータ処理された音を使ってるパターンが多いから今更AIを嫌う理由はあまりないんよね <br> 小室哲哉が自分の声で歌った華原朋美用のデモテープがすでに華原朋美の声になってるのを聴いてこれなら本人いらんよってなってたわ 
+
+55 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ 9737-WtI4)<b> 2026/12/05(土) 14:29:21.39
+ 音楽は下手なもの・売れなかったものをあえて学習する必要ないから高度化が速いんじゃないかな 
+
+56 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ 9723-XSOB)<b> 2026/12/05(土) 14:31:17.90
+ &gt;&gt;36 <br> せやで。覚えててくれてあんがと。 <br>  <br> 今、フォルダ漁ったら <br> ↓これ作ったの2026/01/26で11か月前やのに、なんか既に懐かしい感じや。 <br>  <br> くだらないエロ歌：「すっぽんぽん」 <br> https://tadaup.jp/CkPcO0R8.mp4 (※音量注意。PV風) <br> https://tadaup.jp/CzUclIeB.mp4 (※音量注意。撮影風景) 
+
+57 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 975f-+p2n)<b> 2026/12/05(土) 14:41:04.93
+ SnapRefサンイチ <br> https://tadaup.jp/CPJNY2eV.jpg 
+
+58 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.63][苗]</span><b> </b>(ﾜｯﾁｮｲ a74b-f1jG)<b> 2026/12/05(土) 14:45:32.63
+ snaprefのおかげでもうキャラLoRAは作らなくてもよくなりそうやな 
+
+59 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.32]</span><b> </b>(ﾜｯﾁｮｲ b6aa-+p2n)<b> 2026/12/05(土) 14:46:56.20
+ INMU KING見ててちょっと思うけど小中学生って授業の歌やダンス死ぬほど嫌がるけど多分INMU KINGなら喜んでやると思うんよな <br> これ堂々とできないのがもったいないと思った 
+
+60 </b> <span style="color:green;">警備員[Lv.38]</span><b> </b>(ﾜｯﾁｮｲ 5707-1RTa)<b> 2026/12/05(土) 14:47:11.69
+ &gt;&gt;57 <br> 絶妙に似てないのがええな 
+
+61 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.10][新]</span><b> </b>(ﾜｯﾁｮｲ 9706-4u/X)<b> 2026/12/05(土) 14:47:41.47
+ んなわけないやろ… <br> ネット文化に毒されすぎや… 
+
+62 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.6][新]</span><b> </b>(ﾜｯﾁｮｲ fe93-hv2J)<b> 2026/12/05(土) 14:47:53.36
+ snapref便利すぎるな 
+
+63 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">ハンター[Lv.1826][UR武限+132][UR防限+100][初段森]</span><b> </b>(ﾜｯﾁｮｲ 1703-oT9H)<b> 2026/12/05(土) 14:50:21.06
+ animaののrefか使ってみよ <br> ずっとkrea2のref使ってたんでアニメに戻りたかった 
+
+64 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.8][新]</span><b> </b>(ﾜｯﾁｮｲ e77d-6Vlk)<b> 2026/12/05(土) 14:53:18.12
+ https://tadaup.jp/Cmb4gMpy.jpg <br> ｻﾆﾁ 
+
+65 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.32]</span><b> </b>(ﾜｯﾁｮｲ b6aa-+p2n)<b> 2026/12/05(土) 15:00:05.79
+ &gt;&gt;61 <br> あ？淫夢汚染された小学校見てから言えや <br> https://video.twimg.com/amplify_video/2129002334697226240/vid/avc1/1280x720/lqpiMDQKUTDaC6pi.mp4?tag=29 
+
+66 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.63][苗]</span><b> </b>(ﾜｯﾁｮｲ a74b-f1jG)<b> 2026/12/05(土) 15:01:23.41
+ &gt;&gt;59 <br> 【 悲報】日本の地上波テレビでINMUKINGキッズが大々的に放映される。 <br> Tverで見れる実際の映像、34分50秒から <br> https://tver.jp/episodes/epois3dbyg 
+
+67 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 9795-uI++)<b> 2026/12/05(土) 15:05:10.68
+ snapref革命やな。LORAより手軽で再現性も上や 
+
+68 </b> <span style="color:green;">警備員[Lv.82][SSR武][SSR防][苗]</span><b> </b>(ﾜｯﾁｮｲ caa5-1RTa)<b> 2026/12/05(土) 15:08:44.35
+ サンイチ <br> 参照がこうも上手くいくと、リアス時代とかのいい感じの絵もうちょい残しとけば良かったって思うやね <br> https://tadaup.jp/COn6amib.png 
+
+69 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ ef42-1RTa)<b> 2026/12/05(土) 15:10:41.50
+ 半田屋 <br> https://tadaup.jp/CzwQvXZx.jpg 
+
+70 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.63][苗]</span><b> </b>(ﾜｯﾁｮｲ a74b-f1jG)<b> 2026/12/05(土) 15:15:37.73
+ snaprefはLoRAと違ってモデル性能落とさないのがええな <br> マジでLoRAエンドちゃうこれ？ 
+
+71 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.9]</span><b> </b>(ﾜｯﾁｮｲ 5fdc-9J6h)<b> 2026/12/05(土) 15:18:39.65
+ loraの設定ツメたりする必要がなくなったから、もうキャラのクオリティの差とかなくなるってことやんな 
+
+72 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">ハンター[Lv.1827][UR武限+132][UR防限+100][初段森]</span><b> </b>(ﾜｯﾁｮｲ 1703-oT9H)<b> 2026/12/05(土) 15:20:07.06
+ snaprefまだ使ってないけど同じ使い方でいける感じかな <br> krea2・MMH3imageではキャラクターシートとポーズと背景の3枚参照してる 
+
+73 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.3][新芽]</span><b> </b>(ﾜｯﾁｮｲ 975f-+p2n)<b> 2026/12/05(土) 15:20:33.95
+ いやLoRAも手放せんよ <br> 適材適所やで <br> https://tadaup.jp/CfSs7n3j.jpg 
+
+74 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.6][新]</span><b> </b>(ﾜｯﾁｮｲ fe93-hv2J)<b> 2026/12/05(土) 15:22:11.93
+ mossのloraが微妙なだけだと思うで <br> 再現性高めると今度は素材にないポーズや構図で簡単に破綻しよるし 
+
+75 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ｱｳｱｳｳｰ Sa47-fTQT)<b> 2026/12/05(土) 15:27:48.24
+ mossはsnaprefも微妙やったろ <br> snaprefが評価されてるのはanimaの方 
+
+76 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.10][新]</span><b> </b>(ﾜｯﾁｮｲ 9706-4u/X)<b> 2026/12/05(土) 15:30:39.79
+ そりゃanimaのほうが扱いやすいからsnaprefもanimaのほうが扱いやすいけど <br> でもanimaなんて版権キャラや画風は元々大抵出るやん <br> 版権キャラや画風の出ないmossでこそ活躍するもんちゃうかな 
+
+77 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(JP 0Hba-9KIF)<b> 2026/12/05(土) 15:33:48.22
+ &gt;&gt;65 <br> 発車メロディー定期 
+
+78 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.14]</span><b> </b>(ﾜｯﾁｮｲ 5bb5-rKmn)<b> 2026/12/05(土) 15:34:18.24
+ エージェントでLora作りボロ負けした <br> これが人間なんやなって 
+
+79 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ ef42-1RTa)<b> 2026/12/05(土) 15:35:26.09
+ 一度試してみたかったセミリアル3Dを <br> 参照で画風再現させてMinimax H3で動かしてみたら <br> 実写と同等に動いてくれて感動した！ 
+
+80 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.8][新]</span><b> </b>(ﾜｯﾁｮｲ efe2-iypp)<b> 2026/12/05(土) 15:41:53.32
+ snaprefはanimaもmossも似たようなもんやろ <br> animaは絵師タグとキャラが豊富やからmossのほうがキャラ追加が得意なsnapref向いてる気がするで <br> museにmossの絵柄loraの作り方聞いてそのとおりにやったがいつも通り似なかったで 
+
+81 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.5][新芽]</span><b> </b>(ﾜｯﾁｮｲ 978a-0tAI)<b> 2026/12/05(土) 15:45:45.38
+ NovelAIのAIエージェントでねぇかなー。Qwen4の無規制版出まくってるしネオクラウドの型落ちGPU借りてさぁ&#65374; 
+
+82 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ ef42-1RTa)<b> 2026/12/05(土) 15:57:43.04
+ 参照機能の主な貢献 <br> deepseekちゃんの量産 
+
+83 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.16]</span><b> </b>(ﾜｯﾁｮｲ 1ad6-1RTa)<b> 2026/12/05(土) 16:03:44.03
+ &gt;&gt;72 <br> そこまで万能ではないで、SnapRefは人物（と判断されるもの）と服飾の再現に特化した機能 <br> ポーズはpose抽出で代用すればええんとちゃうか 
+
+84 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 477b-1RTa)<b> 2026/12/05(土) 16:16:27.45
+ 拘り勢は結局snaprefもLoraもどっちも状況に応じて使い分けるしまぁ 
+
+85 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ fe8f-RErQ)<b> 2026/12/05(土) 16:20:28.95
+ 現状は衣装髪型固定ツールって感じやな <br> スタイルは似ない 
+
+86 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">ハンター[Lv.1666][初段森]</span><b> </b>(ﾜｯﾁｮｲ ca9e-LiZ3)<b> 2026/12/05(土) 16:29:33.07
+ snaprefの何が良いかって、「LoRAを作成する素材が手元にある→snaprefで使う角度パターン素材が手元にある」ってことやから、斜めとか横向きとか正面によっておかしくなる件は「その都度snaprefで使う素材の角度選べばええ」ってだけで済む点やよな <br>  <br> そう考えるとマジでLoRA作る意味合いは余程拘る人以外はなくなってきてる気はするでぇ 
+
+87 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][芽]</span><b> </b>(ﾜｯﾁｮｲ 971d-bO1f)<b> 2026/12/05(土) 16:31:54.64
+ 局部も全然似ないね 
+
+88 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ fe5b-L1A5)<b> 2026/12/05(土) 16:40:29.96
+ snapref使いこなせない奴の嫉妬レスが増えてきたな 
+
+89 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.3][芽]</span><b> </b>(ﾜｯﾁｮｲ fa1c-1RTa)<b> 2026/12/05(土) 16:41:18.07
+ &gt;&gt;86 <br> それは「だけで済む」で片づけられる弱点じゃないぞ <br> ワイルドカードでポン出しができんじゃないか <br>  <br> 現状は顔はそっくりさんレベルだし、全体的になまった画質になるしでLoraの代わりにはならんかなあ <br> お手軽さの割にすごい再現度ではあるけれど 
+
+90 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.1][新芽]</span><b> </b>(ﾜｯﾁｮｲ feb1-L1A5)<b> 2026/12/05(土) 16:46:38.80
+ キャラシート参照させるんだよ 
+
+91 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.8][新]</span><b> </b>(ﾜｯﾁｮｲ fe93-hv2J)<b> 2026/12/05(土) 16:49:25.36
+ プロンプトで補強してやること <br> キャラクターの特徴を簡潔に伝える画像を用意すること <br> 一日に一回は排便すること 
+
+92 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.9]</span><b> </b>(ﾜｯﾁｮｲ b711-dMkQ)<b> 2026/12/05(土) 16:52:01.76
+ 歯も磨けよ&#128513; 
+
+93 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ 0b85-uI++)<b> 2026/12/05(土) 16:55:20.14
+ snaprefでもワイルドカードポン出しできるやろ 
+
+94 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.43]</span><b> </b>(ﾜｯﾁｮｲ e385-SZiV)<b> 2026/12/05(土) 16:59:45.38
+ Snaprefってデフォルメキャラ作れなくない？ <br> なんJ民を参照して作ろうと思ったけど無理だった 
+
+95 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ be57-K/Wo)<b> 2026/12/05(土) 17:03:06.86
+ &gt;&gt;93 <br> 参照画像から離れた動きさせると弱くなるし、その都度選択肢直すのは大変だからそこはわからんでもないぞ 
+
+96 </b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 9790-iypp)<b> 2026/12/05(土) 17:03:40.15
+ https://tadaup.jp/ChZ3VH8q.jpg <br>  <br> danbooruのposts/12688107のリファレンスシートでテストしてみたけど、三面図とかだと精度がめちゃくちゃ向上するのね <br> loraと併用しても基本は大丈夫だけど、csよりcharのほうが変に画風引っ張られなくて安定する印象 
+
+97 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.16]</span><b> </b>(ﾜｯﾁｮｲ 1ad6-1RTa)<b> 2026/12/05(土) 17:03:52.61
+ 元画像, Anima_v2a, MOSS_pre1_fp8 <br> SnapRefの設定は全てデフォ、モデルはAnima_BaseとMOSS_sft_int8 <br> In a living room, a chibi girl is lying on a couch. She is sleeping. <br> https://tadaup.jp/ChJSBYvw.webp <br> https://tadaup.jp/Ctgc76JH.webp <br> https://tadaup.jp/CGvnVdDr.webp 
+
+98 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ be57-K/Wo)<b> 2026/12/05(土) 17:05:12.87
+ &gt;&gt;97 <br> こだわり勢は目の描き方が違うになるやつやなぁ 
+
+99 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.12]</span><b> </b>(ﾜｯﾁｮｲ 177b-yGMC)<b> 2026/12/05(土) 17:08:07.63
+ 体位とか精液の質感とかが参照できるようにならんとLoRAのお世話にはなり続けるわ 
+
+100 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 8b1f-Kiro)<b> 2026/12/05(土) 17:09:50.70
+ snaprefは画風の調節が効かないのも難点なんだよなあ <br> realistic,dark,3dcgとか入れると完全にキャラの特徴を無視して別物になってしまう 
+
+101 </b> <span style="color:green;">警備員[Lv.2][新芽]</span><b> </b>(ﾜｯﾁｮｲ 9790-iypp)<b> 2026/12/05(土) 17:22:10.26
+ &gt;&gt;94 <br> 参照 <br> https://tadaup.jp/CLybRBAN.jpg <br> 出力(anima) <br> https://tadaup.jp/CUizKtbB.jpg <br>  <br> Animaだと人外すぎてloraじゃないと無理そうやね <br> mossならいけるんだろうけど 
+
+102 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ 0b85-rMhj)<b> 2026/12/05(土) 17:23:09.36
+ https://tadaup.jp/ChWinBvu.png <br> AnimaでSnapref <br> デフォルメかどうかは分からんがchibiはいけるな <br> 画風調整は参照よりLORAの方が良い気がしてる 
+
+103 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.10]</span><b> </b>(ﾜｯﾁｮｲ db8a-1RTa)<b> 2026/12/05(土) 17:25:01.69
+ たしかにsnaprefの設定をLora呼び出しみたいにプロンプトに入れ込むことはできないわな 
+
+104 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.43]</span><b> </b>(ﾜｯﾁｮｲ e385-SZiV)<b> 2026/12/05(土) 17:28:34.04
+ &gt;&gt;101 <br> キモ過ぎて草 
+
+105 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.3][新芽]</span><b> </b>(ﾜｯﾁｮｲ fe99-L1A5)<b> 2026/12/05(土) 17:32:24.21
+ &gt;&gt;103 <br> ノード作ってとっくにやってる 
+
+106 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ｱｳｱｳ Sa86-1RTa)<b> 2026/12/05(土) 17:39:12.59
+ サンイチ <br> https://i.imgur.com/dRQ7Nbm.mp4 
+
+107 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.5]</span><b> </b>(ﾜｯﾁｮｲ fa1c-1RTa)<b> 2026/12/05(土) 17:39:53.50
+ &gt;&gt;98 <br> そっくりさんにしかならん理由がそれだね <br> あと塗りもモデルの素の状態よりのっぺりした感じになる <br> Snapref　anima <br> https://tadaup.jp/CME8yenZ.png <br> Lora <br> https://tadaup.jp/CL2r39vq.png <br>  <br> 衣装の再現度は凄いんだけどね 
+
+108 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.3][新芽]</span><b> </b>(ﾜｯﾁｮｲ fefc-L1A5)<b> 2026/12/05(土) 17:48:05.03
+ armV5も使わずノードもそれだけじゃそりゃその程度よ 
+
+109 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.18]</span><b> </b>(ﾜｯﾁｮｲ 8b35-1RTa)<b> 2026/12/05(土) 17:49:21.03
+ ワイも&gt;&gt;83の「だけ」に特化したものって印象だったなぁ <br> これもsnapref使いこなせない奴の嫉妬レスなのか？ 
+
+110 </b> <span style="color:green;">警備員[Lv.86][SSR武][SR防][苗]</span><b> </b>(ﾜｯﾁｮｲ 7a36-1RTa)<b> 2026/12/05(土) 17:54:49.74
+ AnimaMuon学習、ようやく少し見えてきた。 <br> ・ 指摘を受けたlr_schedulerは安定のcosineに変更。 <br> ・ 素材は少ないと薄味にしかならん。素材枚数40枚以上安定と悟った。 <br> ・ 再現より味変目標で作ると良い感じになりやすい気がする。 <br> ・ サンプルはICOのヨルダで、１枚目がMuonで2枚目がCAME。ここまでくると好みの問題だがMuonのほうが少しだけアニメ寄りか。 <br>  <br> https://tadaup.jp/CO8FDZz7.png <br> https://tadaup.jp/CV8enkoC.png 
+
+111 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.15]</span><b> </b>(ﾜｯﾁｮｲ 178e-f0i1)<b> 2026/12/05(土) 17:55:38.89
+ mossのStyle学習やけど800stepでいけたわ <br> 煮込みがたりんからmossとのフュージョン型やけど満足 <br> mossの影響がつよいせいかまむこが特によい <br> 学習素材が絵師系なのでカチカチまんになるかなと心配しとったがジューシーマンになっててよかったわ 
+
+112 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.3]</span><b> </b>(ﾜｯﾁｮｲ 975f-XSOB)<b> 2026/12/05(土) 18:05:18.51
+ まあ強度次第やな <br> https://tadaup.jp/CVYAtylp.jpg <br> https://tadaup.jp/CQ9WySTD.jpg 
+
+113 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ be57-LxZx)<b> 2026/12/05(土) 18:06:06.52
+ チンポやん 
+
+114 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.9][新]</span><b> </b>(ﾜｯﾁｮｲ efe2-iypp)<b> 2026/12/05(土) 18:06:38.05
+ ねずみ男感出てきたンゴね 
+
+115 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.168][UR武限][UR防][木]</span><b> </b>(ﾜｯﾁｮｲ 5bb5-rKmn)<b> 2026/12/05(土) 18:07:03.18
+ Geminiエージェントつこてたら初めてグーグルで自撮り認証なんて出たわ 
+
+116 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ ef42-1RTa)<b> 2026/12/05(土) 18:07:30.41
+ ｷｯｼｮ！ 
+
+117 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">ハンター[Lv.2363][UR武限][UR防限][二段森]</span><b> </b>(ﾜｯﾁｮｲ 9aed-WSgc)<b> 2026/12/05(土) 18:08:13.71
+ サンイチ <br> 1枚絵からSnapRef moss deepseekちゃん <br> https://tadaup.jp/CFFgTfd2.jpg 
+
+118 </b> <span style="color:green;">警備員[Lv.38]</span><b> </b>(ﾜｯﾁｮｲ 5707-1RTa)<b> 2026/12/05(土) 18:08:42.16
+ &gt;&gt;112 <br> なんかワロタ <br> ネタ画像作るのは難しそうやなｗ 
+
+119 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 97b7-1RTa)<b> 2026/12/05(土) 18:15:58.45
+ SnapRefの有益な情報が得られてありがたい 
+
+120 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 972e-lNcm)<b> 2026/12/05(土) 18:16:07.26
+ サンイチ <br> https://tadaup.jp/CS4JcZAn.jpeg 
+
+121 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.17][新]</span><b> </b>(ﾜｯﾁｮｲ 237d-h2fo)<b> 2026/12/05(土) 18:20:06.91
+ もしかしてsnaprefすごいのでは？ 
+
+122 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.1][新芽]</span><b> </b>(ﾜｯﾁｮｲ 972e-lNcm)<b> 2026/12/05(土) 18:22:01.08
+ 強度や忠実度を調整したら結構いいのできたりするね 
+
+123 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.8]</span><b> </b>(ﾜｯﾁｮｲ 4782-64YI)<b> 2026/12/05(土) 18:22:49.61
+ &gt;&gt;117 <br> 右w <br> 何食わせたらそうなんねん 
+
+124 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.13][新]</span><b> </b>(ﾜｯﾁｮｲ b6ec-mXvy)<b> 2026/12/05(土) 18:24:15.21
+ &gt;&gt;117 <br> 右の違和感とchibiの可愛さとおっぱいとパンツで目が泳ぐ 
+
+125 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.139][SSR武][UR防][苗]</span><b> </b>(ﾜｯﾁｮｲ 9a45-1RTa)<b> 2026/12/05(土) 18:29:40.77
+ サンイチ、前スレ見て思ったネギの風邪に対する効能を語るHN氏 <br> https://tadaup.jp/Cw2HNG3f.jpg <br>  <br> 最近ネタ画像しかやってない気が… <br> そしてウチ毎度ネギを出そうとするたびに、ネギの英語を調べているような気も 
+
+126 </b> <span style="color:green;">警備員[Lv.200][木]</span><b> </b>(ｵｲｺﾗﾐﾈｵ MM12-LLD0)<b> 2026/12/05(土) 18:33:31.91
+ ワイ的えちえち動画、生成できたけど <br> モザイクかけるんが面倒すぎてアップできんやで…… <br> museならやってくれたりするんかね？ 
+
+127 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ 8b1f-Kiro)<b> 2026/12/05(土) 18:34:30.31
+ &gt;&gt;125 <br> ペスト医師なら素手じゃなくて長袖と手袋着用にしよう（提案） 
+
+128 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">ハンター[Lv.2363][UR武限][UR防限][二段森]</span><b> </b>(ﾜｯﾁｮｲ 9aed-WSgc)<b> 2026/12/05(土) 18:35:51.01
+ &gt;&gt;125 <br> Hatsune Niku？ <br> ペスト仮面怖い・・ 
+
+129 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.6][新芽]</span><b> </b>(ﾜｯﾁｮｲ 0b85-rMhj)<b> 2026/12/05(土) 18:44:59.82
+ &gt;&gt;126 <br> やってくれる。ただし25Mまでしかアップできないヨ 
+
+130 </b> <span style="color:green;">警備員[Lv.38]</span><b> </b>(ﾜｯﾁｮｲ 5707-1RTa)<b> 2026/12/05(土) 18:46:08.99
+ エロ画像CG集作るのに自動でモザイクつけてくれたりするんか？ <br> でも1枚でも貧乳が混じってたら通報されそうやな 
+
+131 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.17]</span><b> </b>(ﾜｯﾁｮｲ 1ad6-1RTa)<b> 2026/12/05(土) 18:46:35.91
+ なんJ民はトンチキかつ記号的すぎる <br> プロンプト自由度を持たせるのはワイには不可能に近いで <br> ２枚目ですらチェリーピックや <br> https://tadaup.jp/CLnPdMNS.webp <br> https://tadaup.jp/CYwyvXk7.webp 
+
+132 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.17]</span><b> </b>(ﾜｯﾁｮｲ 1ad6-1RTa)<b> 2026/12/05(土) 18:47:44.10
+ &gt;&gt;131 <br> 書き忘れたけどMOSS_SnapRefや 
+
+133 </b> <span style="color:green;">警備員[Lv.200][木]</span><b> </b>(ｵｲｺﾗﾐﾈｵ MM12-LLD0)<b> 2026/12/05(土) 18:52:50.31
+ &gt;&gt;129 <br> まじか <br> 5秒ずつとか分割して渡してみよっかな 
+
+134 </b> <span style="color:green;">警備員[Lv.241][UR武][UR防+2][木]</span><b> </b>(ﾜｯﾁｮｲ 47e4-1RTa)<b> 2026/12/05(土) 18:55:39.34
+ &gt;&gt;130 <br> わりと細かい指定も柔軟にやってくれるで <br> 無修正画像をmoss生成、そのあとmuseが後処理でモザイクいれてる <br> https://i.imgur.com/otjNpAh.png <br> https://i.imgur.com/nHsohta.jpeg 
+
+135 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 97ef-DWD3)<b> 2026/12/05(土) 18:57:56.62
+ ドジっ娘Deepseekちゃん <br> かわヨ <br>  <br> https://i.imgur.com/EdtOw5Y.jpeg 
+
+136 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.15]</span><b> </b>(ﾜｯﾁｮｲ cab8-rMhj)<b> 2026/12/05(土) 19:01:50.98
+ &gt;&gt;107 <br> mode charって画風LoRAとかアーティストタグと組み合わせるための設定やろ <br> 画風や塗りを再現するならmode cs <br> LoRA無しでもこのくらいは出るで <br> https://tadaup.jp/CxvWpTrj.jpg 
+
+137 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.139][SSR武][UR防][苗]</span><b> </b>(ﾜｯﾁｮｲ 9a45-1RTa)<b> 2026/12/05(土) 19:17:41.86
+ &gt;&gt;127 <br> あ、なんか足りない感があったのはそれか <br> 指示が足りなくて、帽子までは気づいたんだけどね <br>  <br> &gt;&gt;128 <br> いつものTIPOじゃぁ&#128557; <br> 張ったあとに、「あ、やべ。HMだった」と自分で気づいてトホホだったのに… 
+
+138 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.63][苗]</span><b> </b>(ﾜｯﾁｮｲ 9706-1RTa)<b> 2026/12/05(土) 19:28:33.80
+ サンイチ <br> https://tadaup.jp/CNvAaP6z.png 
+
+139 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ fe1a-E2/+)<b> 2026/12/05(土) 19:57:56.84
+ &gt;&gt;23 <br> libreofficeだと互換性ないときあるからええかもしれん <br> でも昨今の情勢でセキュリティ不安なんよ 
+
+140 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">ハンター[Lv.2363][UR武限][UR防限][二段森]</span><b> </b>(ﾜｯﾁｮｲ 9aed-WSgc)<b> 2026/12/05(土) 20:13:26.03
+ moss+LLMでマンガ練習 <br> セリフと雰囲気だけ伝えて出してもらったbbox無しのプロンプトコピペ <br> https://tadaup.jp/CwvCAf9b.jpg 
+
+141 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.17]</span><b> </b>(ﾜｯﾁｮｲ 1ad6-1RTa)<b> 2026/12/05(土) 20:24:09.36
+ よう知らんけど、ビットコがやられる時は世の暗号通信自体大体だめになるからどこへ逃げても無駄ちゃうんか 
+
+142 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ ef42-1RTa)<b> 2026/12/05(土) 20:26:03.68
+ それよりもこの半導体指数なんとかしてくださいよ！ 
+
+143 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.9][新]</span><b> </b>(ﾜｯﾁｮｲ 764b-QB/0)<b> 2026/12/05(土) 20:32:30.82
+ 全俺が泣いた 
+
+144 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.17]</span><b> </b>(ﾜｯﾁｮｲ 1ad6-1RTa)<b> 2026/12/05(土) 20:36:04.80
+ 金！女！SDXL！！ 
+
+145 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.6]</span><b> </b>(ﾜｯﾁｮｲ 9770-aUIp)<b> 2026/12/05(土) 20:45:16.03
+ 何に変えてもその情報漏洩された瞬間トクリュウに家襲撃されて拷問の末吐かされるんやろ？ <br> イカれた時代へようこそや 
+
+146 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 9767-9J6h)<b> 2026/12/05(土) 20:49:01.33
+ 悪魔がほほえむ時代なんだ！！ 
+
+147 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ ca04-1RTa)<b> 2026/12/05(土) 20:49:58.36
+ 人類の欲望が暴走しとる田所浩二で中和しなきゃ 
+
+148 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.5][新苗]</span><b> </b>(ﾜｯﾁｮｲ 8b3b-iOxn)<b> 2026/12/05(土) 20:54:31.99
+ なんかスレが混乱してるな <br> 個別株でもやってるのか <br> あれ程言ったろ、人生全て賭ける覚悟がないなら米国インデックス投資と金の現物以外やるなと&#129776;&#129402; 
+
+149 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ be57-LxZx)<b> 2026/12/05(土) 20:55:46.76
+ みんなもトクリュウ襲撃には気をつけるんやで <br> https://i.imgur.com/pJxaVF3.jpeg 
+
+150 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.1][新芽]</span><b> </b>(ﾜｯﾁｮｲ 9767-9J6h)<b> 2026/12/05(土) 20:59:06.04
+ 株もFXもやってないロートル野郎やから何が起きてるのかもわからん&#129396;&#129396; <br> みんな大変なんか&#129396; 
+
+151 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.1][新芽]</span><b> </b>(ﾜｯﾁｮｲ ca04-1RTa)<b> 2026/12/05(土) 21:01:23.51
+ ビットコイン死んだせいかゴールドがやっと上がってきて草やね 
+
+152 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.154][苗]</span><b> </b>(ﾜｯﾁｮｲ 83fb-SuYZ)<b> 2026/12/05(土) 21:01:45.30
+ &#127880;で撃退しようとするとは将来有望やな。撃退されてトラウマになりそうなのは入れ歯やけど 
+
+153 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.22]</span><b> </b>(ﾜｯﾁｮｲ 7a39-1RTa)<b> 2026/12/05(土) 21:02:01.67
+ ComfyUIを経由しないで目的をシンプルにして負荷軽減がトレンド 
+
+154 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.15][新]</span><b> </b>(ﾜｯﾁｮｲ 9acd-DKBt)<b> 2026/12/05(土) 21:10:00.50
+ スレ見てたらワイだけmoss使いこなされへんように思えてきて泣きそう 
+
+155 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.11][新]</span><b> </b>(ﾜｯﾁｮｲ 7a93-COAo)<b> 2026/12/05(土) 21:16:37.20
+ &gt;&gt;140 <br> 風刺も効いてて普通に読めるやん <br> もう人間がプロンプト書く時代やないんやな 
+
+156 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.31][木]</span><b> </b>(ﾜｯﾁｮｲ 4701-udzN)<b> 2026/12/05(土) 21:17:30.82
+ mossでloraの効きが悪かったから離れてたわいも同じやで <br> loraとsnapref両方使ってやってみよ 
+
+157 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.5][新芽]</span><b> </b>(ﾜｯﾁｮｲ a7f7-UTQC)<b> 2026/12/05(土) 21:18:55.77
+ &gt;&gt;149 <br> なんJアローン(実態は財産無し独居老人) 
+
+158 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.12]</span><b> </b>(ﾜｯﾁｮｲ 9706-4u/X)<b> 2026/12/05(土) 21:18:58.28
+ だから言ったやん、moss animeなんて待たんでさっさと始めなされ、使いこなすまで時間かかるで、って 
+
+159 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.17]</span><b> </b>(ﾜｯﾁｮｲ 976a-JOFf)<b> 2026/12/05(土) 21:22:18.60
+ &gt;&gt;131 <br> 再現ええやん <br> ワイも同じ事したけどもっと下手や 
+
+160 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.2][新芽]</span><b> </b>(ﾜｯﾁｮｲ 9767-9J6h)<b> 2026/12/05(土) 21:23:50.36
+ だから乗り遅れるから最新技術に触らないといけないってなんのよな <br> ここでも聞けなくなるし、指くわえてるだけになるし <br>  <br> AIに聞けって話なんやけど、それが正しいとも限らんし良い結果になるとも限らんしな 
+
+161 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.15][新]</span><b> </b>(ﾜｯﾁｮｲ 7303-ytDd)<b> 2026/12/05(土) 21:30:07.59
+ 新しいものが出たら先陣切って色々作例が出してくれる人がいるし、そこまで出せるという目標にもなるので追いつけ追い越せの精神は大事(最後尾から低めの見物 
+
+162 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.9][新]</span><b> </b>(ﾜｯﾁｮｲ fe93-hv2J)<b> 2026/12/05(土) 21:30:18.76
+ mossに学習必要な要素なんて特にないやろ 
+
+163 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ｱｳｱｳｳｰ Sa47-fTQT)<b> 2026/12/05(土) 21:34:13.86
+ bbox（構造化プロンプト）のせいで難しそうに見えてる説 <br> 普通のプロンプトでも画像生成できるんやけどな 
+
+164 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.10]</span><b> </b>(ﾜｯﾁｮｲ e77d-6Vlk)<b> 2026/12/05(土) 21:34:59.97
+ https://tadaup.jp/CKEZCWgP.jpg <br> なぜかほぼこういう表情になる 
+
+165 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ fe7f-tHFG)<b> 2026/12/05(土) 21:39:25.07
+ moss始めのうちはプロンプトエンハンサーをオンにして日本語でプロンプト書いてみるのもええで <br> 返事のないmuseみたいなもんや <br>  <br> 「えっちなオマンコ描いて！！」 <br> とかそれだけでええから&#129402; 
+
+166 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.10][新]</span><b> </b>(ﾜｯﾁｮｲ efe2-iypp)<b> 2026/12/05(土) 21:41:54.94
+ プロンプトエンハンサー？？？ <br> こうやろ 
+
+167 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.12]</span><b> </b>(ﾜｯﾁｮｲ 1aa0-vez6)<b> 2026/12/05(土) 22:03:34.38
+ むしろPEが阻止しそうな内容やないか 
+
+168 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 977e-lNcm)<b> 2026/12/05(土) 22:13:59.03
+ それオフでも日本語は使えるで <br> どっちかっていうとQwenが読んでる部分が大きいんじゃないかね 
+
+169 </b> <span style="color:green;">警備員[Lv.89][SSR武][UR防][苗]</span><b> </b>(ﾜｯﾁｮｲ 8b38-+QYe)<b> 2026/12/05(土) 22:15:30.58
+ リファレンスシート参照したらちゃんと1girl言ってやらんと分裂するなー 
+
+170 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.10][新]</span><b> </b>(ﾜｯﾁｮｲ efe2-iypp)<b> 2026/12/05(土) 22:25:51.57
+ mossは好きな絵柄が出すにはlora必須やがlora作りが癖強で学習した絵柄を出すのも癖強 <br> 完コピ無理な原因がmoss推論側にあるからloraも1エポック単位で人体崩壊せず妥協出来る絵柄を何度も試すんや <br> museに相談してたらmossを勝手に敵とか戦いとか表現しだして草 
+
+171 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ fed4-XSOB)<b> 2026/12/05(土) 22:33:20.61
+ mossにqwenやminimax並みとは言わんでもkrea2 identify edit並みの画像参照パワーがあれば理想だったんやけどなぁ 
+
+172 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.6]</span><b> </b>(ﾜｯﾁｮｲ 973b-Oosq)<b> 2026/12/05(土) 22:33:51.61
+ とにかくチンチンをいい感じにしてくれ&#128545; 
+
+173 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.45][苗]</span><b> </b>(ﾜｯﾁｮｲ 4707-rCpv)<b> 2026/12/05(土) 22:44:24.53
+ &#129302;「逆剥けにしました」 
+
+174 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ caed-1RTa)<b> 2026/12/05(土) 22:54:33.63
+ https://tadaup.jp/CmdUVRwi.mp4 
+
+175 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.7][新]</span><b> </b>(ﾜｯﾁｮｲ be57-LxZx)<b> 2026/12/05(土) 23:04:32.66
+ 海の巨大生物が持つ神秘感というバフ <br> それと驚きの撥水力 
+
+176 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.32]</span><b> </b>(ﾜｯﾁｮｲ b6aa-+p2n)<b> 2026/12/05(土) 23:17:02.89
+ 最近サブノーティカとかいうクソ怖海洋ゲームやったんだけどこんなノリでDeepSeekちゃん画像作ってくれませんか&#10067; <br> https://tadaup.jp/CsUhTKW3.jpg 
+
+177 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.7][新]</span><b> </b>(ﾜｯﾁｮｲ be57-LxZx)<b> 2026/12/05(土) 23:19:21.03
+ あれVRでやると強烈やで <br> 潜水ゴーグルとVRヘッドセットの相性良良すぎや 
+
+178 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ eff3-1RTa)<b> 2026/12/05(土) 23:22:31.81
+ ＞この太った魚が「中国語の鯨鯨の発音が日本語だと男性陰茎に聴こえると知った時の顔が見たい」 
+
+179 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.7][新]</span><b> </b>(ﾜｯﾁｮｲ 0b85-rMhj)<b> 2026/12/05(土) 23:45:53.24
+ やっぱりDeepseekeerちゃん <br> お○ん○ん連呼してるよな！？ 
+
+180 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.9][新]</span><b> </b>(ﾜｯﾁｮｲ 7fb5-MPIJ)<b> 2026/12/06(日) 00:01:08.09
+ 実は巨娘界隈の新星になれる器かもしれんな 
+
+181 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">ハンター[Lv.894][森]</span><b> </b>(ﾜｯﾁｮｲ 4f0d-JK4W)<b> 2026/12/06(日) 00:05:04.79
+ https://x.com/skrblue_/status/2128727484799787250 <br>  <br> 中華後宮ものドラマ見てたら、主人公が皇帝に不貞を疑われて「私と彼は潔白です！」って訴えるシーンで、デカい声で「ちんちんぱいぱい！！」って言ってて、多分中国語で「清清白白（q&#299;ng q&#299;ng b&#225;i b&#225;i）」なんだろうと思うけど、日本語の音的には今一番言っちゃいけないワードすぎるだろ…と思った <br>  <br> しかも直後に皇帝が「ちんちんぱいぱい！？！？（潔白だと！？）」って倍デカい声で聞き返してたから余計に無理だった　連呼しないでください <br>  <br> https://x.com/sharoshiba/status/2128812263591330009 <br>  <br> ちなみに「優しく触れる」は中国語で「ちんちんぱんぱん／&#36731;&#36731;&#30896;&#30896;(q&#299;ngq&#299;ng p&#232;ngp&#232;ng)」です。 
+
+182 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.5][新芽]</span><b> </b>(ﾜｯﾁｮｲ 4f67-55M/)<b> 2026/12/06(日) 00:07:24.59
+ 中国語ちょっとこれ良くないですね <br> これは良くないですね 
+
+183 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ cff3-HTzk)<b> 2026/12/06(日) 00:12:06.10
+ タオパイパイどころじゃなかったね・・・ 
+
+184 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.20]</span><b> </b>(ﾜｯﾁｮｲ 8f85-iOBy)<b> 2026/12/06(日) 00:50:01.72
+ チンポチンポチンポ　爆発するぜ&#65374; 
+
+185 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.16]</span><b> </b>(ﾜｯﾁｮｲ 8f8f-rEsS)<b> 2026/12/06(日) 00:53:31.40
+ よく使われてそうなチンが卑猥な意味になってる日本がおかしいのでは？ 
+
+186 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 4fd1-HTzk)<b> 2026/12/06(日) 01:05:13.96
+ イタリアかどっかでは「乾杯」が「チンチン」やしな 
+
+187 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 0f85-qg4k)<b> 2026/12/06(日) 01:08:17.90
+ 日本でもあっちっちがちんちんになったりちんちこちんになる地域もあるんですよ！ 
+
+188 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.8]</span><b> </b>(ﾜｯﾁｮｲ 4f3b-u5hg)<b> 2026/12/06(日) 01:09:57.95
+ 漢字文化圏全体で見ても「ちん」発音が男性器の意味になってるの日本だけっぽいんだよな 
+
+189 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.283][UR武限+11][UR防+10][木]</span><b> </b>(ﾜｯﾁｮｲ cff3-HTzk)<b> 2026/12/06(日) 01:13:34.17
+ 名古屋弁のちんちこちんは擁護できないわ <br> ちんちん（熱い）が強化されてちんちこちん（超熱い）になるのワザとでしょ 
+
+190 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 7f9e-rfTn)<b> 2026/12/06(日) 01:25:15.53
+ 数年ぶりに見つけた <br> こんなところに移住してたのか 
+
+191 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.10][新]</span><b> </b>(ﾜｯﾁｮｲ 7fb5-MPIJ)<b> 2026/12/06(日) 01:26:16.76
+ クジラのペニスは2mあります 
+
+192 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 7f3e-TaXI)<b> 2026/12/06(日) 01:37:00.64
+ デフォの絵柄がチャッピーで <br> 追加学習でもモデルの癖のが勝るとか <br> MOSSって普通に産廃じゃね 
+
+193 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.10]</span><b> </b>(ﾜｯﾁｮｲ 4f7d-kOxq)<b> 2026/12/06(日) 01:41:34.40
+ おまえらのちんちんは清清だよな 
+
+194 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.18]</span><b> </b>(ﾜｯﾁｮｲ 8f7d-8Q10)<b> 2026/12/06(日) 01:43:33.42
+ &gt;&gt;186 <br> 一説によるとあれも中国語の請請（どうぞ）が語源らしい 
+
+195 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ cff8-LBny)<b> 2026/12/06(日) 01:44:50.21
+ きよきよしい 
+
+196 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.7][苗]</span><b> </b>(ﾜｯﾁｮｲ 8f3b-XeaD)<b> 2026/12/06(日) 01:57:28.71
+ 暑すぎて眠れない&#129402; 
+
+197 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.4][新芽]</span><b> </b>(ﾜｯﾁｮｲ 4f7f-4ZsB)<b> 2026/12/06(日) 02:16:10.93
+ Moss使いこなせない奴の嫉妬レス増えてきたな 
+
+198 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.11]</span><b> </b>(ﾜｯﾁｮｲ 7f93-MPIJ)<b> 2026/12/06(日) 02:31:24.71
+ mossは絵柄Loraちゃんと乗るよ <br> 素材にない構図やポーズで破綻しやすいだけ <br> 作りたいものが明確ならええんちゃう 
+
+199 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 7f6f-6Jal)<b> 2026/12/06(日) 02:35:20.16
+ &gt;&gt;190 <br> 4-5年前から特に変わっていない件 
+
+200 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 4fc3-bITF)<b> 2026/12/06(日) 02:35:38.35
+ まあMOSSの優秀な部分てQwen3.5-9Bなんですけどね 
+
+201 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.11]</span><b> </b>(ﾜｯﾁｮｲ 0f81-3co+)<b> 2026/12/06(日) 03:05:24.88
+ 版権キャラ出す気がない奴にとってはMossは神 <br> まあNeoなんですけどね <br> BBOXの指定範囲を重ねまくっても高いデザイン性を維持してくれるのはXLと隔世の感がある 
+
+202 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.64][苗]</span><b> </b>(ﾜｯﾁｮｲ 4f4b-JOaM)<b> 2026/12/06(日) 03:25:56.69
+ Museめちゃええなこれ 
+
+203 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.65][苗]</span><b> </b>(ﾜｯﾁｮｲ 4f04-HTzk)<b> 2026/12/06(日) 04:13:49.18
+ &gt;&gt;131 <br> J民は安定して出すの難しいやね <br> SnapRef Mossノードのstrength ヤケクソ気味に上げると少し安定するかも <br> https://ibb.co/Pv3BHLJ8 <br> 勢い <br> https://ibb.co/pBcpcwWF 
+
+204 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.11]</span><b> </b>(ﾜｯﾁｮｲ 4f7d-kOxq)<b> 2026/12/06(日) 04:16:17.83
+ フォトショ起動したら2027になってた 
+
+205 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.12]</span><b> </b>(ﾜｯﾁｮｲ 4f7d-kOxq)<b> 2026/12/06(日) 04:57:55.41
+ https://tadaup.jp/CLupUIyC.jpg <br> コーヒー2杯で夜も眠れず 
+
+206 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.0][新芽]</span><b> </b>(ﾜｯﾁｮｲ 4f8e-+3VK)<b> 2026/12/06(日) 04:58:42.40
+ 性欲はうつりにけりな　いたづらに　わが身エロ絵を　ながめせしまに… 
+
+207 今、天王星のwiki見てきたら軌道傾斜角(i) が0.774°だった</b> <span style="color:green;">警備員[Lv.9]</span><b> </b>(ﾜｯﾁｮｲ 4f3b-u5hg)<b> 2026/12/06(日) 05:02:51.21
+ https://ul.h3z.jp/Q6PCLkCf.jpeg <br> 睡眠の重要性 
+
