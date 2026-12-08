@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T06:04:53.453899+09:00",
+  "checked_at": "2026-12-09T06:04:57.724508+09:00",
   "coverage_gap": false,
   "full_at": "2026-12-01T06:05:03.883498+09:00",
   "missing_urls": [],
@@ -720,6 +720,10 @@
       "date": "2026-10-28T13:41:35+09:00",
       "file": "\u30a8\u30e9\u30fc\u304c\u51fa\u3066\u56f0\u3063\u305f\u3068\u304d\u306f\uff1f.html"
     },
+    "https://seesaawiki.jp/nai_ch/d/%a5%bb%a5%c3%a5%af%a5%b9%282%bf%cd%29": {
+      "date": "2026-12-08T15:00:57+09:00",
+      "file": "\u30bb\u30c3\u30af\u30b9(2\u4eba).html"
+    },
     "https://seesaawiki.jp/nai_ch/d/%a5%d7%a5%ea%a5%ad%a5%e5%a5%a2%a5%b7%a5%ea%a1%bc%a5%ba": {
       "date": "2026-11-07T10:00:47+09:00",
       "file": "\u30d7\u30ea\u30ad\u30e5\u30a2\u30b7\u30ea\u30fc\u30ba.html"
@@ -761,7 +765,7 @@
       "file": "\u7279\u5fb4\u30fb\u4f53\u578b\u30fb\u9aea\u578b.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a4%a2%b9%d4": {
-      "date": "2026-12-04T00:40:41+09:00",
+      "date": "2026-12-08T22:02:38+09:00",
       "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u3042\u884c.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a4%ab%b9%d4": {
@@ -784,6 +788,10 @@
       "date": "2026-11-10T01:45:24+09:00",
       "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u3084\u884c.html"
     },
+    "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a4%ef%a4%f2%a4%f3%a4%bd%a4%ce%c2%be": {
+      "date": "2026-12-08T11:13:38+09:00",
+      "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u308f\u3092\u3093\u305d\u306e\u4ed6.html"
+    },
     "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a5%a2%a5%a4%a5%c9%a5%eb%a5%de%a5%b9%a5%bf%a1%bc%b7%cf": {
       "date": "2026-12-05T17:40:41+09:00",
       "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u30a2\u30a4\u30c9\u30eb\u30de\u30b9\u30bf\u30fc\u7cfb.html"
@@ -797,7 +805,7 @@
       "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_VTuber.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%c9%fe%be%fe": {
-      "date": "2026-11-27T18:05:37+09:00",
+      "date": "2026-12-09T00:08:50+09:00",
       "file": "\u670d\u98fe.html"
     },
     "https://seesaawiki.jp/nai_ch/d/1111_WSL2": {
