@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T06:04:14.759310+09:00",
+  "checked_at": "2026-12-19T06:04:18.195621+09:00",
   "coverage_gap": false,
   "full_at": "2026-12-01T06:05:03.883498+09:00",
   "missing_urls": [],
@@ -713,7 +713,7 @@
       "file": "\u304a\u3059\u3059\u3081\u30c4\u30fc\u30eb\u30fb\u30ea\u30f3\u30af\u96c6.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%a5%a2%a1%bc%a5%c6%a5%a3%a5%b9%a5%c8": {
-      "date": "2026-11-17T14:28:32+09:00",
+      "date": "2026-12-19T01:19:36+09:00",
       "file": "\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%a5%a8%a5%e9%a1%bc%a4%ac%bd%d0%a4%c6%ba%a4%a4%c3%a4%bf%a4%c8%a4%ad%a4%cf%a1%a9": {
@@ -777,7 +777,7 @@
       "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u3055\u884c.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a4%bf%b9%d4": {
-      "date": "2026-11-20T17:45:41+09:00",
+      "date": "2026-12-18T18:02:58+09:00",
       "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u305f\u884c.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a4%ca%b9%d4": {
@@ -787,6 +787,10 @@
     "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a4%cf%b9%d4": {
       "date": "2026-11-27T04:05:53+09:00",
       "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u306f\u884c.html"
+    },
+    "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a4%de%b9%d4": {
+      "date": "2026-12-18T20:10:45+09:00",
+      "file": "\u7248\u6a29\u30ad\u30e3\u30e9\u518d\u73fe_\u307e\u884c.html"
     },
     "https://seesaawiki.jp/nai_ch/d/%c8%c7%b8%a2%a5%ad%a5%e3%a5%e9%ba%c6%b8%bd/%a4%e4%b9%d4": {
       "date": "2026-11-10T01:45:24+09:00",
