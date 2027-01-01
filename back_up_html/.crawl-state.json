@@ -1,7 +1,7 @@
 {
-  "checked_at": "2027-01-01T06:03:54.931095+09:00",
-  "coverage_gap": false,
-  "full_at": "2027-01-01T06:03:54.931095+09:00",
+  "checked_at": "2027-01-02T06:03:51.361438+09:00",
+  "coverage_gap": true,
+  "full_at": "2027-01-02T06:03:51.361438+09:00",
   "missing_urls": [
     "https://seesaawiki.jp/nai_ch/d/%5BR18%B1%D3%BE%A7%C1%B4%CA%B8_%A5%CC%A1%BC%A5%C9%A1%A6%CF%AA%BD%D0",
     "https://seesaawiki.jp/nai_ch/d/%A4%A2",
